@@ -1,0 +1,1 @@
+import{n as e}from"./regional-pricing.BgDMGzLr.js";document.readyState===`loading`?document.addEventListener(`DOMContentLoaded`,e,{once:!0}):e();

@@ -1,0 +1,1 @@
+function e(e){return t=>{e(t).catch(e=>console.error(e))}}export{e as t};
