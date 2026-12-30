@@ -1,0 +1,1 @@
+document.documentElement.dataset.lightDismissBound!==`true`&&(document.documentElement.dataset.lightDismissBound=`true`,document.addEventListener(`pointerdown`,e=>{let t=e.target;t instanceof Node&&document.querySelectorAll(`details[data-light-dismiss][open]`).forEach(e=>{e.contains(t)||e.removeAttribute(`open`)})}));
